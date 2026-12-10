@@ -88,6 +88,10 @@ You don't need to memorize this list — it's here for reference. Just describe 
 | `explain-this-codebase` | Explain a codebase in plain English for non-technical readers |
 | `add-new-skill` | Scaffold new skills following the standard format |
 | `check-prd-readiness` | Score a PRD's readiness for an AI code pipeline with traffic-light ratings |
+| `draft-session-content` | Build a structured course outline for a webinar, workshop or multi-session programme |
+| `draft-post-and-newsletter` | Draft a LinkedIn post or newsletter section grounded in your own notes and past posts |
+| `check-session-content-ready` | Review a session outline against its outcome, audience, timeframe and style, with a pass or fail report |
+| `create-slide-deck` | Turn content into a consistent, on-brand .pptx deck with plain-language copy and speaker notes |
 
 ---
 
