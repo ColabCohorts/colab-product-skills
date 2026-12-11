@@ -96,6 +96,10 @@ You don't need to memorize this list — it's here for reference. Just describe 
 | `prepare-to-listen` | Prepare a leader to listen well in a pre-mortem |
 | `run-pre-mortem` | List 12 blunt reasons a project failed, grouped into themes |
 | `rank-pre-mortem-risks` | Sort pre-mortem risks into fix first, plan B, watch and ignore |
+| `draft-session-content` | Build a structured course outline for a webinar, workshop or multi-session programme |
+| `draft-post-and-newsletter` | Draft a LinkedIn post or newsletter section grounded in your own notes and past posts |
+| `check-session-content-ready` | Review a session outline against its outcome, audience, timeframe and style, with a pass or fail report |
+| `create-slide-deck` | Turn content into a consistent, on-brand .pptx deck with plain-language copy and speaker notes |
 
 ---
 
